@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <iostream>
 #include <SDL.h>
 #include <SDL_image.h>
@@ -52,3 +53,16 @@ int main(int argc, char *argv[])
 
     return 0;
 }
+=======
+#include <App.h>
+
+int main(int argc, char *argv[])
+{
+    App app = App(1920, 1080);
+    app.run();
+
+    app.destroy();
+
+    return 0;
+}
+>>>>>>> 0488b628 (updated files)

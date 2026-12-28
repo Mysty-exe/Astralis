@@ -39,10 +39,17 @@ It focuses on building and experimenting with dynamic systems such as planetary 
 
 ### Rendering
 
+<<<<<<< HEAD
 - SDL used for 2D rendering
 - Objects drawn with scaling to support large distances
 - Trajectories rendered as predicted motion paths
 - Particle effects used for visual clarity
+=======
+-sdd OpenGL used for all rendering
+- Objects rendered with position scaling to maintain precision
+- Trajectories drawn as line paths based on velocity integration
+- Skybox and visual effects supported
+>>>>>>> 0488b628 (updated files)
 
 ### Architecture
 
@@ -126,5 +133,10 @@ build/     generated build files
 
 ## Notes
 
+<<<<<<< HEAD
 - Distances and sizes are scaled for numerical stability
 - Performance depends on number of simulated bodies
+=======
+- Distances and radii are scaled to maintain numerical stability
+- Large simulations depend on CPU performance
+>>>>>>> 0488b628 (updated files)
