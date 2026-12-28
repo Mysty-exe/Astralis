@@ -16,8 +16,7 @@ void Camera::resizeDimensions(float width, float height)
     this->height = height;
 }
 
-Vector
-Camera::getOffset()
+Vector Camera::getOffset()
 {
     return offset;
 }
